@@ -23,6 +23,7 @@ config/icon="res://gol_flash_arena_oficial.png"
 config/quit_on_go_back=false
 
 [autoload]
+Licenca="*res://autoload/Licenca.gd"
 
 PlayersGlobal="*res://players_global.gd"
 CupGlobal="*res://scripts/CupGlobal.gd"

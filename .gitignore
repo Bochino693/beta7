@@ -8,3 +8,5 @@ APK-Pronto/
 *.idsig
 # cache do plugin Android (jars para compilar)
 tools/android/StrikeSerial/.cache/
+# chave de criptografia do ativador (NUNCA vai pro GitHub)
+tools/.chave_cripto.txt
